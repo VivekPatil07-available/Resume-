@@ -1,8 +1,8 @@
 # Resume-
-# 📊 Hi there, I'm [Your Name], Sir! | Data Analyst
+# 📊 Hi there, I'm [Vivek Dilip Patil], ! | Data Analyst
 
 ### 🎯 Professional Objective
-Passionate **Data Analyst** dedicated to transforming raw data into actionable business insights. I specialize in data cleaning, exploratory data analysis (EDA), and building interactive dashboards, **sir**.
+Passionate **Data Analyst** dedicated to transforming raw data into actionable business insights. I specialize in data cleaning, exploratory data analysis (EDA), and building interactive dashboards.
 
 ---
 
